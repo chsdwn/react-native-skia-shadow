@@ -80,5 +80,6 @@ export const SkiaShadow = (props: SkiaShadowProps) => {
 const styles = StyleSheet.create({
   canvas: {
     position: 'absolute',
+    zIndex: -1,
   },
 });
